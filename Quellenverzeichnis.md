@@ -17,7 +17,8 @@ Freepik, "Government Icons", Flaticon, https://www.flaticon.com/free-icons/gover
 Statista, "BiP pro Kopf und pro Bundesland", Statista, https://de.statista.com/statistik/daten/studie/73061/umfrage/bundeslaender-im-vergleich-bruttoinlandsprodukt/. <br>
 GovData, "Bruttoinlandsprodukt nach Ländern", GovData, https://www.govdata.de/suche/daten/bruttoinlandsprodukt-nach-lander. <br>
 Statista, "Statistik Ukraine Stützgelder", Statista, https://de.statista.com/infografik/27275/ruestungs-und-waffenhilfezusagen-von-regierungen-an-die-ukraine/. <br>
-BMAS (Bundesministerium für Arbeit und Soziales), "Daten Regelsätze Bürgergeld", BMAS, https://www.bmas.de/DE/Arbeit/Grundsicherung-Buergergeld/Leistungen-und-Bedarfe-im-Buergergeld/leistungen-und-bedarfe-im-buergergeld.html.
+BMAS (Bundesministerium für Arbeit und Soziales), "Daten Regelsätze Bürgergeld", BMAS, https://www.bmas.de/DE/Arbeit/Grundsicherung-Buergergeld/Leistungen-und-Bedarfe-im-Buergergeld/leistungen-und-bedarfe-im-buergergeld.html. <br>
+Bundesministerium der Finanzen, "Bundeshaushalt - Gesamtübersicht", Bundesministerium der Finanzen, https://www.bundesfinanzministerium.de/Datenportal/Daten/offene-daten/haushalt-oeffentliche-finanzen/s05-bundeshaushalt-Gesamtuebersicht/s05-bundeshaushalt-Gesamtuebersicht.html,.
 
 ## Artikel
 DW, "Poverty in Germany at Its Highest Since Reunification", DW, https://www.dw.com/en/poverty-in-germany-at-its-highest-since-reunification/a-18268757.
