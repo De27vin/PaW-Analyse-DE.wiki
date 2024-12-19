@@ -1,0 +1,1 @@
+https://de.statista.com/statistik/daten/studie/73061/umfrage/bundeslaender-im-vergleich-bruttoinlandsprodukt/
