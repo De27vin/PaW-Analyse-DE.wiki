@@ -1,7 +1,7 @@
 # Quellenverzeichnis
 
 ## Bilder
-dmncwndrlch, „Reichstag in Berlin,“ Pixabay, https://pixabay.com/de/photos/deutschland-berlin-bundestag-4891297/, Licensed under Pixabay License.
+dmncwndrlch, „Reichstag in Berlin,“ Pixabay, https://pixabay.com/de/photos/deutschland-berlin-bundestag-4891297/, Licensed under Pixabay License. <br>
 Pixabay, "Employment Office Arge Jobcenter", Pixabay, https://pixabay.com/photos/employment-office-arge-jobcenter-2157225/, Licensed under Pixabay License.
 
 ## Icons
