@@ -23,8 +23,8 @@ Bundesministerium der Finanzen, "Bundeshaushalt - Gesamtübersicht", Bundesminis
 ## Artikel
 DW, "Poverty in Germany at Its Highest Since Reunification", DW, https://www.dw.com/en/poverty-in-germany-at-its-highest-since-reunification/a-18268757. <br>
 DW, "Warum Deutschlands Ampelkoalition zerbrochen ist", DW, https://www.dw.com/de/deutschland-regierung-ampelkoalition-olaf-scholz-christian-lindner-fdp-spd-gr%C3%BCne/a-70717075. <br>
-zdf, "Wie Scholz und Lindner die Ampel zerbrachen", zdf, https://www.zdf.de/nachrichten/politik/deutschland/ampel-aus-scholz-lindner-haushalt-100.html.
-Deutscher Bundestag, "Heftige Kontroverse über die deutsche Migrationspolitik", Deutscher Bundestag, https://www.bundestag.de/dokumente/textarchiv/2023/kw38-de-aktuelle-stunde-massenmigration-966502.
+zdf, "Wie Scholz und Lindner die Ampel zerbrachen", zdf, https://www.zdf.de/nachrichten/politik/deutschland/ampel-aus-scholz-lindner-haushalt-100.html. <br>
+Deutscher Bundestag, "Heftige Kontroverse über die deutsche Migrationspolitik", Deutscher Bundestag, https://www.bundestag.de/dokumente/textarchiv/2023/kw38-de-aktuelle-stunde-massenmigration-966502. <br>
 Tichys Einblicke, "Nach Ampel-Aus: Welche wirtschaftlichen Ansätze bieten CDU und AfD?", Tichys Einblicke, https://www.tichyseinblick.de/wirtschaft/ampel-aus-wirtschaftliche-ansaetze-cdu-afd.
 
 ## Sonstige
