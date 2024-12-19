@@ -2,9 +2,9 @@
 
 ## Bilder
 dmncwndrlch, „Reichstag in Berlin,“ Pixabay, https://pixabay.com/de/photos/deutschland-berlin-bundestag-4891297/, Licensed under Pixabay License. <br>
-Pixabay, "Employment Office Arge Jobcenter", Pixabay, https://pixabay.com/photos/employment-office-arge-jobcenter-2157225/, Licensed under Pixabay License.
-IMAGO, "Drei Farben für Deutschland – eine Stimme für Europa", IMAGO, https://dgap.org/sites/default/files/styles/dgap_content_large/public/imago0139296527h_0_nl.jpg?itok=5IHI__y6, Licensed under IMAGO License.
-Taxi-Times, "Bruch der Ampelkoalition – Reaktionen aus dem Taxigewerbe", Taxi-Times, https://taxi-times.com/wp-content/uploads/2024/11/Defekte-Ampel-1-Foto-Pexels-ABCDee-David-Bearbeitung-Axel-Ruehle-750x531.jpg, Licensed under Taxi-Times License.
+Pixabay, "Employment Office Arge Jobcenter", Pixabay, https://pixabay.com/photos/employment-office-arge-jobcenter-2157225/, Licensed under Pixabay License. <br>
+IMAGO, "Drei Farben für Deutschland – eine Stimme für Europa", IMAGO, https://dgap.org/sites/default/files/styles/dgap_content_large/public/imago0139296527h_0_nl.jpg?itok=5IHI__y6, Licensed under IMAGO License. <br>
+Taxi-Times, "Bruch der Ampelkoalition – Reaktionen aus dem Taxigewerbe", Taxi-Times, https://taxi-times.com/wp-content/uploads/2024/11/Defekte-Ampel-1-Foto-Pexels-ABCDee-David-Bearbeitung-Axel-Ruehle-750x531.jpg, Licensed under Taxi-Times License. <br>
 Hannes P Albert/dpa/picture alliance, "Alternative for Germany (AfD)", Hannes P Albert/dpa/picture alliance, https://static.dw.com/image/70305665_605.jpg, Licensed under Hannes P Albert/dpa/picture alliance License.
 
 ## Icons
